@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 I'm Viacheslav
 
 <!--
 **searcherm1/searcherm1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I have a 17 years experience in engineering, conducting structural stress analysis and modeling structural behaviour using linear and non-linear models, analyzed results and provided recomendations to design engineers.\
+
+Now I'm passionate about ML and AI and looking for an opportunity to work in this field.\
+
+You can find here some projects I have been working on to illustrate my skills and knowledge.
+- 📫 How to reach me:\
+  
