@@ -1,24 +1,10 @@
 ## Hi there 👋 I'm Viacheslav
 
-<!--
-**searcherm1/searcherm1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have a 17 years experience in engineering, conducting structural stress analysis and modeling structural behaviour using linear and non-linear models, analyzed results and provided recomendations to design engineers.
 
-Here are some ideas to get you started:
+Now I'm passionate about ML and AI and looking for an opportunity to work in this field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-I have a 17 years experience in engineering, conducting structural stress analysis and modeling structural behaviour using linear and non-linear models, analyzed results and provided recomendations to design engineers.\
-
-Now I'm passionate about ML and AI and looking for an opportunity to work in this field.\
-
-You can find here some projects I have been working on to illustrate my skills and knowledge.\
+You can find here some projects I have been working on to illustrate my skills and knowledge.
 
 📫 Reach me via:\
     [![LinkedIn: @viacheslav-gvozdenskiy](https://img.shields.io/badge/LinkedIn-@viacheslav--gvozdenskiy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viacheslav-gvozdenskiy-37364a4a/)\
